@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Page not found — HoloDive</title>
+<meta name="robots" content="noindex" />
+<style>
+  :root { --deep:#0A0E27; --blue:#0066FF; --cyan:#00D4FF; --ink:#e8f1ff; --dim:#8fa2bd; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    background:radial-gradient(120% 90% at 50% 0%, #12204a 0%, var(--deep) 55%, #05070f 100%);
+    color:var(--ink); font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    padding:32px; -webkit-font-smoothing:antialiased;
+  }
+  .card { max-width:560px; text-align:center; }
+  .mark { font:800 20px/1 'Inter',sans-serif; letter-spacing:-0.5px; margin-bottom:36px; }
+  .mark span { color:var(--cyan); }
+  .depth { font:600 12px/1 ui-monospace,Menlo,monospace; letter-spacing:.28em; text-transform:uppercase; color:var(--cyan); margin-bottom:18px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.08; letter-spacing:-1.2px; margin:0 0 16px; }
+  p { color:var(--dim); font-size:16px; line-height:1.65; margin:0 0 32px; }
+  .actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  a.btn {
+    display:inline-block; padding:14px 26px; border-radius:10px; text-decoration:none;
+    font-weight:600; font-size:15px; transition:transform .15s ease, box-shadow .15s ease;
+  }
+  a.primary { background:linear-gradient(135deg,var(--blue),var(--cyan)); color:#03121f; box-shadow:0 10px 30px rgba(0,102,255,.35); }
+  a.ghost { border:1px solid rgba(143,162,189,.35); color:var(--ink); }
+  a.btn:hover { transform:translateY(-1px); }
+  .foot { margin-top:44px; font:500 11px/1.6 ui-monospace,Menlo,monospace; color:#4a5568; letter-spacing:.06em; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="mark">Holo<span>Dive</span></div>
+    <div class="depth">404 · no signal at this depth</div>
+    <h1>This page isn’t on the reef.</h1>
+    <p>The link you followed doesn’t exist, or it moved. The surface is still above you — head back up, or take the demo for a dive.</p>
+    <div class="actions">
+      <a class="btn primary" href="/">Back to the surface</a>
+      <a class="btn ghost" href="/demo/">Try the demo</a>
+    </div>
+    <div class="foot">HoloDive · AI underwater goggles · concept stage</div>
+  </main>
+</body>
+</html>
